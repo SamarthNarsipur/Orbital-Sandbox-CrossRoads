@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>N-Body Gravity & Orbital Sandbox</title>
+        <link rel="stylesheet" href="style.css" />
+        </head>
+        <body>
+            <div id="app">
+                <canvas id="simCanvas"></canvas>
+
+
+                <div class="hud-panel" id="telemetry">
+                    <h2>ORBITAL TELEMETRY</h2>
+                    <div class="stat-row"><span>Bodies:</span> <strong id="statBodies">0</strong></div>
+                    <div class="stat-row"><span>Sim Time :</span> <strong id="statTime">0.0 yr</strong></div>
+                    <div class="stat-row"><span>Total Energy:</span> <strong id="statEnergy">0.00 J</strong></div>
+                    <div class="stat-row"><span>Zoom:</span> <strong id="statZoom">1.00x</strong></div>
+                    </div>
+
+
+                    <aside class="hud-panel" id="controls">
+                        <h2>SANDBOX CONTROLS</h2>
+
+                        <div class="control-group">
+                            <label>Spawn Body Type</label>
+                            <div class="btn-grid" id="bodyTypeSelector">
+                                <button class="type-btn active" data-type="asteroid">Asteroid</button>
+                                <button class="type-btn" data-type="planet">Planet</button>
+                                <button class="type-btn" data-type="star">Star</button>
+                                <button class="type-btn" data-type="blackhole">Black Hole</button>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <label>Preset Systems</label>
+                            <select id="presetSelect">
+                                <option value="empty">Empty Space</option>
+                                <option value="solar" selected>Solar System></option>
+                                <option value="binary">Binary Stars + Planet</option>
+                                <option value="figure8">Figure-8 Three-Body</option>
+                                <option value="accretion">Black Hole Disk</option>
+                            </select>
+                            <button id="loadPresetBtn" class="action-btn">Load Preset</button>
+                        </div>
+
+                        <div class="control-group">
+                            <label>Gravity (G): <span id="gVal">1.0</span></label>
+                            <input type="range" id="gSlider" min="0.1" max="4.0" step="0.1" value="1.0" />
+
+                            <label>Time Speed: <span id="dtVal">1.0x</span></label>
+                            <input type="range" id="dtSlider" min="0.1" max="4" step="0.1" value="1.0" />
+
+                            <label>Trail Length: <span id="trailVal">120</span></label>
+                            <input type="range" id="trailSlider" min="0" max="400" step="10" value="120" />
+                        </div>
+
+                        <div class="control-group toggles">
+                            <label><input type="checkbox" id="toggleVectors" checked /> Show Velocity Vectors</label>
+                            <label><input type="checkbox" id="toggleGrid" checked /> Show Spacetime Grid</label>
+                            <label><input type="checkbox" id="toggleCollisions" checked /> Merge On Collision</label>
+                        </div>
+
+                        <div class="control-group row-btns">
+                            <button id="pauseBtn" class="action-btn">Pause</button>
+                            <button id="clearBtn" class="action-btn danger">Clear All</button>
+                        </div>
+                    </aside>
+
+
+                    <div id="hintBar">
+                        Click & Drag to launch body • Scroll to zoom • Right-Click Drag to Pan
+                    </div>
+                </div>
+                
+                <script src="physics.js"></script>
+                <script src="presets.js"></script>
+                <script src="renderer.js"></script>
+                <script src="main.js"></script>
+            </body>
+        </html>
+
+
+
+
+
+
+                    
