@@ -20,7 +20,7 @@ I'm a physics student, so I tried to keep the math underneath as legit as possib
 * **Scroll Wheel:** Zoom in and out
 * **Right-Click + Drag (or Shift + Drag):** Pan around space
 * **Spacebar:** Pause / Resume
-* **R:** Reset the current preset
+* **R:** Reset the current preset to get a fresh new start!
 <img width="1917" height="907" alt="Screenshot 2026-12-02 201533" src="https://github.com/user-attachments/assets/e99240a4-cf34-4c96-8970-3b0790155032" />
 
 ## Built with
